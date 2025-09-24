@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Node/Frontend (falls du später was dazulegst)
+node_modules/
+dist/
+build/
+.next/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
